@@ -1,0 +1,6 @@
+limitation_periods:
+  high_court_writ: 90
+  high_court_letters_patent_appeal: 30
+  supreme_court_slp: 90
+  tribunal_orders: 60
+  default: 90
